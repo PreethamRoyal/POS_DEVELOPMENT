@@ -1,4 +1,4 @@
-package com.zosh.pos.system;
+package com.zosh;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
